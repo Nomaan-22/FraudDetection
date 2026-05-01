@@ -1,0 +1,17 @@
+[
+  "sender_txn_count",
+  "sender_unique_recipients",
+  "sender_diversity_ratio",
+  "recipient_txn_count",
+  "recipient_unique_senders",
+  "recipient_diversity_ratio",
+  "log_amount_balance_ratio",
+  "log_balance_drop",
+  "log_balance_drop_dev",
+  "out_degree",
+  "in_degree",
+  "pagerank_sender",
+  "pagerank_recipient",
+  "clustering_sender",
+  "clustering_recipient"
+]

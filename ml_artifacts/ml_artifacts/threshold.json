@@ -1,0 +1,5 @@
+{
+  "default_threshold": 0.5,
+  "precision_focused_threshold": 0.9,
+  "note": "Tune based on precision/recall requirement"
+}

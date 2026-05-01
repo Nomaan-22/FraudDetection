@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900">
+  <defs>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 18px Arial, sans-serif; fill: #475569; }
+      .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 2.5; rx: 18; ry: 18; }
+      .box2 { fill: #eef4ff; stroke: #1d4ed8; stroke-width: 2.5; rx: 18; ry: 18; }
+      .box3 { fill: #f0fdf4; stroke: #15803d; stroke-width: 2.5; rx: 18; ry: 18; }
+      .box4 { fill: #fff7ed; stroke: #c2410c; stroke-width: 2.5; rx: 18; ry: 18; }
+      .decision { fill: #fefce8; stroke: #a16207; stroke-width: 2.5; }
+      .text { font: 600 22px Arial, sans-serif; fill: #0f172a; text-anchor: middle; }
+      .small { font: 500 18px Arial, sans-serif; fill: #334155; text-anchor: middle; }
+      .tiny { font: 500 17px Arial, sans-serif; fill: #334155; text-anchor: middle; }
+      .label { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .edge { stroke: #334155; stroke-width: 3; fill: none; }
+      .yesno { font: 700 18px Arial, sans-serif; fill: #334155; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1900" fill="#ffffff"/>
+  <text x="800" y="60" class="title" text-anchor="middle">UPI Fraud Detection Demo Application</text>
+  <text x="800" y="95" class="subtitle" text-anchor="middle">Academic Process Flow Diagram</text>
+
+  <rect x="600" y="130" width="400" height="70" class="box"/>
+  <text x="800" y="173" class="text">User / Analyst</text>
+
+  <rect x="520" y="250" width="560" height="95" class="box2"/>
+  <text x="800" y="290" class="text">Frontend Interface</text>
+  <text x="800" y="320" class="small">React + TypeScript + Vite</text>
+
+  <rect x="530" y="395" width="540" height="80" class="box2"/>
+  <text x="800" y="440" class="text">Transaction Input / Simulation Request</text>
+
+  <rect x="570" y="525" width="460" height="80" class="box2"/>
+  <text x="800" y="570" class="text">FastAPI Backend</text>
+
+  <rect x="570" y="655" width="460" height="80" class="box"/>
+  <text x="800" y="700" class="text">Request Validation</text>
+
+  <rect x="520" y="785" width="560" height="90" class="box"/>
+  <text x="800" y="825" class="text">Fraud Model Service</text>
+  <text x="800" y="855" class="small">Central orchestration for inference and explanation</text>
+
+  <rect x="120" y="955" width="360" height="250" class="box2"/>
+  <text x="300" y="995" class="text">Serialized Artifacts</text>
+  <text x="300" y="1040" class="small">XGBoost Model</text>
+  <text x="300" y="1080" class="small">Sender Behavior Lookup</text>
+  <text x="300" y="1120" class="small">Recipient Behavior Lookup</text>
+  <text x="300" y="1160" class="small">Graph Lookup Table</text>
+  <text x="300" y="1200" class="small">Threshold Configuration</text>
+
+  <rect x="620" y="955" width="360" height="250" class="box3"/>
+  <text x="800" y="995" class="text">Feature Engineering Pipeline</text>
+  <text x="800" y="1040" class="small">Transaction Features</text>
+  <text x="800" y="1080" class="small">Behavioral Features</text>
+  <text x="800" y="1120" class="small">Graph Features</text>
+  <text x="800" y="1160" class="small">Train-time lookup enrichment</text>
+  <text x="800" y="1200" class="small">Unified feature vector creation</text>
+
+  <rect x="1120" y="955" width="360" height="250" class="box4"/>
+  <text x="1300" y="995" class="text">Explanation Engine</text>
+  <text x="1300" y="1040" class="small">XGBoost contribution scores</text>
+  <text x="1300" y="1080" class="small">Top contributing features</text>
+  <text x="1300" y="1120" class="small">Human-readable insights</text>
+  <text x="1300" y="1160" class="small">Decision support explanation</text>
+
+  <rect x="600" y="1285" width="400" height="80" class="box3"/>
+  <text x="800" y="1330" class="text">XGBoost Inference Engine</text>
+
+  <rect x="630" y="1415" width="340" height="80" class="box3"/>
+  <text x="800" y="1460" class="text">Fraud Probability Score</text>
+
+  <polygon points="800,1545 980,1620 800,1695 620,1620" class="decision"/>
+  <text x="800" y="1608" class="text">Probability</text>
+  <text x="800" y="1638" class="tiny">&gt;= Decision Threshold?</text>
+
+  <rect x="220" y="1735" width="360" height="90" class="box4"/>
+  <text x="400" y="1780" class="text">Fraud Alert / Review Required</text>
+
+  <rect x="1020" y="1735" width="360" height="90" class="box3"/>
+  <text x="1200" y="1780" class="text">Legitimate / Low Risk</text>
+
+  <rect x="620" y="1735" width="360" height="90" class="box2"/>
+  <text x="800" y="1775" class="text">Frontend Result Display</text>
+  <text x="800" y="1805" class="small">Verdict, probability, explanation, top contributors</text>
+
+  <path d="M800 200 L800 250" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 345 L800 395" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 475 L800 525" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 605 L800 655" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 735 L800 785" class="edge" marker-end="url(#arrow)"/>
+
+  <path d="M620 1040 L480 1040 L480 830 L520 830" class="edge" marker-end="url(#arrow)"/>
+  <path d="M980 1040 L1120 1040" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 875 L800 955" class="edge" marker-end="url(#arrow)"/>
+
+  <path d="M800 1205 L800 1285" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 1365 L800 1415" class="edge" marker-end="url(#arrow)"/>
+  <path d="M800 1495 L800 1545" class="edge" marker-end="url(#arrow)"/>
+
+  <path d="M620 1620 L400 1620 L400 1735" class="edge" marker-end="url(#arrow)"/>
+  <text x="500" y="1605" class="yesno">Yes</text>
+
+  <path d="M980 1620 L1200 1620 L1200 1735" class="edge" marker-end="url(#arrow)"/>
+  <text x="1090" y="1605" class="yesno">No</text>
+
+  <path d="M400 1825 L400 1850 L800 1850 L800 1825" class="edge" marker-end="url(#arrow)"/>
+  <path d="M1200 1825 L1200 1850 L800 1850 L800 1825" class="edge" marker-end="url(#arrow)"/>
+</svg>
